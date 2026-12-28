@@ -1,4 +1,4 @@
-# Hi, I'm Neon3579 👋
+# Hi, I'm CM
 
 **AI undergraduate at Kyonggi University · Competitive programmer**
 
