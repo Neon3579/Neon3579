@@ -1,8 +1,8 @@
 # Hi, I'm Neon3579 👋
 
-**AI undergraduate at Kyonggi University · Competitive programmer · Open-source developer**
+**AI undergraduate at Kyonggi University · Competitive programmer**
 
-I build and experiment with generative AI, efficient inference, and software systems. I'm especially interested in making AI models and agents more capable, reliable, and practical on consumer hardware.
+I'm interested in generative AI, efficient model inference, and agent systems. I use AI-assisted development to explore and prototype software, while working to deepen my understanding of the underlying algorithms and engineering decisions.
 
 ## Education & Competitive Programming
 
@@ -17,7 +17,9 @@ I build and experiment with generative AI, efficient inference, and software sys
 - **Agent systems:** tool calling, long-term memory, multi-agent collaboration, and evaluation
 - **Systems engineering:** native desktop applications and performance optimization
 
-## Selected Projects
+## AI-Assisted Projects
+
+These projects were developed with substantial AI assistance and reflect my experimentation and technical interests.
 
 | Project | Description |
 | :--- | :--- |
@@ -28,7 +30,7 @@ I build and experiment with generative AI, efficient inference, and software sys
 | [**AlgoBench**](https://github.com/Neon3579/JavaJudgeEngine) | Java SE judge engine for comparing solution correctness and execution time across shared test cases. |
 | [**SIC Assembler**](https://github.com/Neon3579/c-assembler) | Two-pass SIC assembler implemented in C, from symbol resolution to object-code generation. |
 
-## Technologies
+## Technologies Explored
 
 `Python` · `C/C++` · `Java` · `Rust` · `JavaScript` · `SQL`  
 `PyTorch` · `ComfyUI` · `Ollama` · `Node.js` · `Git`
