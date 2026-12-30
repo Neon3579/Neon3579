@@ -7,7 +7,7 @@ I'm interested in generative AI, efficient model inference, and agent systems. I
 ## Education & Competitive Programming
 
 - **Kyonggi University** (South Korea) — Undergraduate, Artificial Intelligence
-- **2026 ICPC Seoul Regional** — On-site contestant
+- **Honorable Mention — 2026 ICPC Asia Seoul Regional Onsite Contest** (November 14, 2026) · [Certificate](certificates/ICPC-2026-Seoul-Honorable-Mention.pdf)
 - Interests: algorithms, data structures, and competitive programming
 
 ## Research & Engineering Interests
